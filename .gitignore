@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials and environment files
+.env
+.env.*
+
+# User-provided data
+data/*.csv
+!data/README.md
+
+# Generated run outputs
+runs/
+literature_survey_automation/
+paper_structure_automation/
+paper_enrichment_automation/
+idea_combination_automation/
+
+# Local archives
+*.zip

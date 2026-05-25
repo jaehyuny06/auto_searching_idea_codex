@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PaperEnrichment",
+  "type": "object",
+  "required": [
+    "paper_id",
+    "doi",
+    "title",
+    "core_contribution",
+    "research_question",
+    "system_model",
+    "reusable_mechanisms",
+    "baseline_or_comparator",
+    "candidate_controls",
+    "metrics",
+    "parameter_regime",
+    "assumptions",
+    "limitations",
+    "combination_hooks",
+    "assumption_challenges",
+    "novelty_risks",
+    "feasibility_risks",
+    "evidence"
+  ],
+  "properties": {
+    "paper_id": {"type": "string"},
+    "doi": {"type": "string"},
+    "title": {"type": "string"},
+    "core_contribution": {"type": "string"},
+    "research_question": {"type": "string"},
+    "system_model": {"type": "string"},
+    "reusable_mechanisms": {"type": "array", "items": {"type": "string"}},
+    "baseline_or_comparator": {"type": "string"},
+    "candidate_controls": {"type": "array", "items": {"type": "string"}},
+    "metrics": {"type": "array", "items": {"type": "string"}},
+    "parameter_regime": {"type": "array", "items": {"type": "string"}},
+    "assumptions": {"type": "array", "items": {"type": "string"}},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "combination_hooks": {"type": "array", "items": {"type": "string"}},
+    "assumption_challenges": {"type": "array", "items": {"type": "string"}},
+    "novelty_risks": {"type": "array", "items": {"type": "string"}},
+    "feasibility_risks": {"type": "array", "items": {"type": "string"}},
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["field", "source_text"],
+        "properties": {
+          "field": {"type": "string"},
+          "source_text": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CombinationCandidate",
+  "type": "object",
+  "required": [
+    "candidate_id",
+    "generation_operator",
+    "source_current_context",
+    "source_papers",
+    "source_fragments",
+    "draft_hypothesis",
+    "rationale",
+    "required_baseline",
+    "required_controls",
+    "expected_failure_mode",
+    "novelty_risk",
+    "feasibility_risk",
+    "screening_queries",
+    "next_formal_step"
+  ],
+  "properties": {
+    "candidate_id": {"type": "string"},
+    "generation_operator": {"type": "string"},
+    "source_current_context": {"type": "string"},
+    "source_papers": {"type": "array", "items": {"type": "string"}},
+    "source_fragments": {"type": "array", "items": {"type": "string"}},
+    "draft_hypothesis": {"type": "string"},
+    "rationale": {"type": "string"},
+    "required_baseline": {"type": "string"},
+    "required_controls": {"type": "array", "items": {"type": "string"}},
+    "expected_failure_mode": {"type": "string"},
+    "novelty_risk": {"type": "string"},
+    "feasibility_risk": {"type": "string"},
+    "screening_queries": {"type": "array", "items": {"type": "string"}},
+    "next_formal_step": {"type": "string"}
+  }
+}

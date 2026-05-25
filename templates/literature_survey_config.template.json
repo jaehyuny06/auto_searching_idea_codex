@@ -1,0 +1,29 @@
+{
+  "survey_id": "my_project_survey",
+  "topic": "Stage 0 literature survey for my project.",
+  "output_dir": "literature_survey_automation/runs/my_project_survey",
+  "year_from": 2013,
+  "target_count": 50,
+  "per_query_limit": 20,
+  "arxiv_per_query_limit": 5,
+  "reference_depth": 1,
+  "reference_seed_limit": 5,
+  "references_per_seed": 50,
+  "crossref_enrich_limit": 50,
+  "use_arxiv": true,
+  "use_crossref": true,
+  "use_apis": true,
+  "require_q1": true,
+  "require_all_keywords": false,
+  "seed_dois": [],
+  "seed_queries": [
+    "keyword 1",
+    "keyword 2",
+    "keyword 3"
+  ],
+  "required_keywords": [
+    "core term 1",
+    "core term 2"
+  ],
+  "scimago_csv": "data/scimago.csv"
+}

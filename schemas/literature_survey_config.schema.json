@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LiteratureSurveyConfig",
+  "type": "object",
+  "required": ["survey_id", "output_dir", "seed_queries"],
+  "properties": {
+    "survey_id": {"type": "string"},
+    "topic": {"type": "string"},
+    "output_dir": {"type": "string"},
+    "year_from": {"type": "integer"},
+    "target_count": {"type": "integer"},
+    "per_query_limit": {"type": "integer"},
+    "arxiv_per_query_limit": {"type": "integer"},
+    "reference_depth": {"type": "integer"},
+    "reference_seed_limit": {"type": "integer"},
+    "references_per_seed": {"type": "integer"},
+    "crossref_enrich_limit": {"type": "integer"},
+    "use_apis": {"type": "boolean"},
+    "use_arxiv": {"type": "boolean"},
+    "use_crossref": {"type": "boolean"},
+    "require_q1": {"type": "boolean"},
+    "require_all_keywords": {"type": "boolean"},
+    "seed_dois": {"type": "array", "items": {"type": "string"}},
+    "seed_queries": {"type": "array", "items": {"type": "string"}},
+    "input_papers_jsonl": {"type": "array", "items": {"type": "string"}},
+    "required_keywords": {"type": "array", "items": {"type": "string"}},
+    "scimago_csv": {"type": "string"},
+    "contact_email": {"type": "string"},
+    "max_requests": {"type": "integer"},
+    "refresh_cache": {"type": "boolean"}
+  }
+}

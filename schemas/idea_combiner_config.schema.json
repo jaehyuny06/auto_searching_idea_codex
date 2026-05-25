@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IdeaCombinerConfig",
+  "type": "object",
+  "required": ["combiner_id", "output_dir"],
+  "properties": {
+    "combiner_id": {"type": "string"},
+    "output_dir": {"type": "string"},
+    "context_files": {"type": "array", "items": {"type": "string"}},
+    "paper_structure_run_dir": {"type": "string"},
+    "fragments_jsonl": {"type": "array", "items": {"type": "string"}},
+    "enriched_papers_jsonl": {"type": "array", "items": {"type": "string"}},
+    "candidate_count": {"type": "integer"}
+  }
+}

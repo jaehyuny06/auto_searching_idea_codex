@@ -1,0 +1,20 @@
+{
+  "run_id": "my_project",
+  "topic_hint": "Generate Stage 0 candidate ideas for my project.",
+  "output_dir": "runs/my_project",
+  "candidate_count": 8,
+  "context_files": [
+    "my_research_context.md"
+  ],
+  "focus_axes": [
+    "stronger baseline",
+    "robustness",
+    "control confounds",
+    "mechanism isolation",
+    "metric extension"
+  ],
+  "forbidden_directions": [
+    "broad claim without named baseline",
+    "causal claim without controls"
+  ]
+}

@@ -1,0 +1,5 @@
+# No third-party Python packages are required.
+# The tools use only the Python standard library.
+#
+# Recommended runtime:
+# Python 3.10 or newer

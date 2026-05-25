@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PaperStructureConfig",
+  "type": "object",
+  "required": ["structure_id", "output_dir"],
+  "properties": {
+    "structure_id": {"type": "string"},
+    "survey_run_dir": {"type": "string"},
+    "input_papers_jsonl": {"type": "array", "items": {"type": "string"}},
+    "output_dir": {"type": "string"},
+    "require_q1": {"type": "boolean"},
+    "include_score_threshold": {"type": "number"},
+    "sentences_per_field": {"type": "integer"},
+    "required_keywords": {"type": "array", "items": {"type": "string"}},
+    "topic_terms": {"type": "array", "items": {"type": "string"}}
+  }
+}

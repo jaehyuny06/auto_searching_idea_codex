@@ -1,0 +1,10 @@
+{
+  "combiner_id": "my_project_combination",
+  "output_dir": "idea_combination_automation/runs/my_project_combination",
+  "context_files": [
+    "my_research_context.md"
+  ],
+  "paper_structure_run_dir": "paper_structure_automation/runs/my_project_survey",
+  "enriched_papers_jsonl": [],
+  "candidate_count": 8
+}

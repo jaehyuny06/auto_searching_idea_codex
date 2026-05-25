@@ -1,0 +1,19 @@
+{
+  "structure_id": "my_project_survey",
+  "survey_run_dir": "literature_survey_automation/runs/my_project_survey",
+  "output_dir": "paper_structure_automation/runs/my_project_survey",
+  "require_q1": true,
+  "include_score_threshold": 5.0,
+  "sentences_per_field": 2,
+  "required_keywords": [
+    "core term 1",
+    "core term 2"
+  ],
+  "topic_terms": [
+    "important concept 1",
+    "important concept 2",
+    "important mechanism",
+    "important metric",
+    "important baseline"
+  ]
+}
